@@ -1,0 +1,501 @@
+SaleID,OrderDate,Product,City,CustomerSegment,Quantity,UnitPrice,Revenue
+1,2025-11-24,Espresso,Delhi,Premium,5,150.00,750.00
+2,2025-04-25,Cappuccino,Delhi,Premium,2,220.00,440.00
+3,2025-08-05,Espresso,Delhi,Regular,4,150.00,600.00
+4,2025-09-16,Americano,Delhi,Premium,4,250.00,1000.00
+5,2025-11-29,"Cold Brew",Gurugram,New,4,200.00,800.00
+6,2025-10-29,Latte,Delhi,Regular,7,180.00,1260.00
+7,2025-05-23,Cappuccino,Mumbai,New,2,120.00,240.00
+8,2025-07-14,Espresso,Bangalore,New,5,120.00,600.00
+9,2025-08-24,Americano,Delhi,New,2,220.00,440.00
+10,2025-05-31,"Cold Brew",Gurugram,New,4,250.00,1000.00
+11,2025-02-05,Espresso,Mumbai,New,2,150.00,300.00
+12,2025-02-21,Mocha,Bangalore,New,6,150.00,900.00
+13,2025-07-09,Latte,Mumbai,Premium,5,250.00,1250.00
+14,2025-12-16,"Cold Brew",Delhi,Premium,3,220.00,660.00
+15,2025-05-06,Cappuccino,Jaipur,New,5,250.00,1250.00
+16,2025-12-19,Americano,Mumbai,Premium,6,120.00,720.00
+17,2025-04-28,Espresso,Bangalore,New,5,120.00,600.00
+18,2025-04-19,Americano,Bangalore,Regular,8,200.00,1600.00
+19,2025-11-26,Mocha,Mumbai,New,3,150.00,450.00
+20,2025-10-15,Americano,Bangalore,Premium,7,220.00,1540.00
+21,2025-07-24,Latte,Mumbai,Regular,8,120.00,960.00
+22,2025-01-25,Espresso,Mumbai,Premium,3,250.00,750.00
+23,2025-08-05,Americano,Delhi,New,7,220.00,1540.00
+24,2025-08-28,Americano,Bangalore,Premium,1,250.00,250.00
+25,2025-02-28,"Cold Brew",Gurugram,New,6,120.00,720.00
+26,2025-05-31,Mocha,Mumbai,New,1,250.00,250.00
+27,2025-05-15,Americano,Mumbai,Premium,2,250.00,500.00
+28,2025-06-02,"Cold Brew",Gurugram,Premium,4,150.00,600.00
+29,2025-07-11,Cappuccino,Gurugram,Premium,1,220.00,220.00
+30,2025-06-15,Mocha,Delhi,Regular,6,180.00,1080.00
+31,2025-05-03,Espresso,Mumbai,Premium,2,120.00,240.00
+32,2025-09-06,Espresso,Gurugram,Regular,3,250.00,750.00
+33,2025-09-01,Americano,Mumbai,New,7,150.00,1050.00
+34,2025-10-04,"Cold Brew",Mumbai,Premium,5,200.00,1000.00
+35,2025-12-10,"Cold Brew",Bangalore,New,8,120.00,960.00
+36,2025-05-07,Cappuccino,Delhi,New,1,220.00,220.00
+37,2025-10-11,Cappuccino,Gurugram,Regular,1,120.00,120.00
+38,2025-12-29,"Cold Brew",Delhi,Regular,2,120.00,240.00
+39,2025-06-19,Espresso,Gurugram,Regular,5,250.00,1250.00
+40,2025-09-06,Cappuccino,Gurugram,Regular,8,150.00,1200.00
+41,2025-08-31,Mocha,Mumbai,Regular,2,250.00,500.00
+42,2025-08-09,Latte,Jaipur,New,8,250.00,2000.00
+43,2025-01-28,"Cold Brew",Delhi,Regular,7,250.00,1750.00
+44,2025-06-23,Espresso,Mumbai,Regular,4,220.00,880.00
+45,2025-08-18,Cappuccino,Jaipur,Regular,5,200.00,1000.00
+46,2025-05-08,Espresso,Jaipur,Premium,2,120.00,240.00
+47,2025-11-30,Americano,Delhi,Regular,4,150.00,600.00
+48,2025-07-28,Mocha,Jaipur,Regular,7,120.00,840.00
+49,2025-03-26,Mocha,Delhi,New,5,200.00,1000.00
+50,2025-05-27,Mocha,Gurugram,Premium,8,150.00,1200.00
+51,2025-04-08,Latte,Mumbai,Regular,1,250.00,250.00
+52,2025-06-10,Espresso,Delhi,Premium,8,220.00,1760.00
+53,2025-09-29,Cappuccino,Delhi,Premium,2,150.00,300.00
+54,2025-02-05,Americano,Delhi,Premium,4,200.00,800.00
+55,2025-03-03,Americano,Mumbai,Premium,1,220.00,220.00
+56,2025-02-11,Mocha,Gurugram,Premium,6,180.00,1080.00
+57,2025-04-15,"Cold Brew",Bangalore,Regular,5,200.00,1000.00
+58,2025-03-09,"Cold Brew",Bangalore,New,6,120.00,720.00
+59,2025-01-05,Mocha,Gurugram,Premium,2,120.00,240.00
+60,2025-10-03,Cappuccino,Gurugram,New,3,180.00,540.00
+61,2025-02-05,Cappuccino,Bangalore,New,3,200.00,600.00
+62,2025-10-06,"Cold Brew",Bangalore,Premium,1,250.00,250.00
+63,2025-10-11,Latte,Delhi,Regular,5,120.00,600.00
+64,2025-02-24,"Cold Brew",Gurugram,Regular,5,180.00,900.00
+65,2025-11-06,Cappuccino,Bangalore,Regular,5,220.00,1100.00
+66,2025-09-08,Latte,Delhi,Regular,7,180.00,1260.00
+67,2025-01-23,Espresso,Bangalore,Regular,5,150.00,750.00
+68,2025-08-15,Americano,Jaipur,Premium,1,120.00,120.00
+69,2025-02-08,"Cold Brew",Mumbai,Premium,1,180.00,180.00
+70,2025-10-26,Americano,Mumbai,New,3,120.00,360.00
+71,2025-06-07,Latte,Delhi,New,4,250.00,1000.00
+72,2025-05-08,"Cold Brew",Delhi,New,7,220.00,1540.00
+73,2025-03-21,Cappuccino,Mumbai,Regular,7,120.00,840.00
+74,2025-04-02,"Cold Brew",Bangalore,New,4,180.00,720.00
+75,2025-03-23,"Cold Brew",Delhi,New,1,200.00,200.00
+76,2025-04-24,Cappuccino,Jaipur,New,5,150.00,750.00
+77,2025-04-25,Espresso,Mumbai,New,6,180.00,1080.00
+78,2025-02-05,Latte,Bangalore,Premium,7,250.00,1750.00
+79,2025-10-02,Latte,Delhi,Regular,5,150.00,750.00
+80,2025-10-25,Latte,Delhi,Regular,7,180.00,1260.00
+81,2025-06-10,Mocha,Gurugram,Premium,2,200.00,400.00
+82,2025-10-23,Cappuccino,Bangalore,Regular,7,120.00,840.00
+83,2025-09-24,Americano,Mumbai,New,7,120.00,840.00
+84,2025-12-07,Latte,Gurugram,New,2,250.00,500.00
+85,2025-06-03,Americano,Bangalore,Premium,7,180.00,1260.00
+86,2025-07-26,"Cold Brew",Bangalore,Premium,3,150.00,450.00
+87,2025-08-04,"Cold Brew",Jaipur,Premium,3,220.00,660.00
+88,2025-10-19,Latte,Jaipur,Premium,1,180.00,180.00
+89,2025-05-27,Cappuccino,Jaipur,Premium,6,200.00,1200.00
+90,2025-08-15,Mocha,Mumbai,Premium,8,250.00,2000.00
+91,2025-03-28,"Cold Brew",Delhi,New,6,120.00,720.00
+92,2025-05-01,"Cold Brew",Bangalore,Regular,4,150.00,600.00
+93,2025-01-13,Espresso,Mumbai,New,2,200.00,400.00
+94,2025-08-01,"Cold Brew",Gurugram,Regular,7,200.00,1400.00
+95,2025-07-24,Cappuccino,Mumbai,Premium,1,120.00,120.00
+96,2025-08-06,Cappuccino,Mumbai,Premium,8,120.00,960.00
+97,2025-10-13,Cappuccino,Delhi,New,3,200.00,600.00
+98,2025-12-08,Americano,Gurugram,Premium,6,200.00,1200.00
+99,2025-11-10,"Cold Brew",Gurugram,New,8,150.00,1200.00
+100,2025-09-01,Mocha,Bangalore,Regular,5,220.00,1100.00
+101,2025-09-06,"Cold Brew",Mumbai,New,8,120.00,960.00
+102,2025-05-27,Cappuccino,Bangalore,New,6,220.00,1320.00
+103,2025-02-11,Cappuccino,Mumbai,Regular,7,250.00,1750.00
+104,2025-03-20,"Cold Brew",Mumbai,Regular,7,200.00,1400.00
+105,2025-06-19,Americano,Jaipur,New,1,150.00,150.00
+106,2025-08-04,Mocha,Gurugram,Premium,1,220.00,220.00
+107,2025-07-14,Mocha,Delhi,New,5,200.00,1000.00
+108,2025-08-03,Americano,Gurugram,Premium,4,200.00,800.00
+109,2025-04-23,Latte,Jaipur,New,1,200.00,200.00
+110,2025-06-22,"Cold Brew",Jaipur,Premium,3,200.00,600.00
+111,2025-03-07,Americano,Gurugram,Regular,7,220.00,1540.00
+112,2025-10-16,"Cold Brew",Delhi,Regular,7,150.00,1050.00
+113,2025-08-25,Cappuccino,Delhi,New,7,180.00,1260.00
+114,2025-04-19,Mocha,Bangalore,New,7,180.00,1260.00
+115,2025-08-04,Latte,Delhi,New,1,250.00,250.00
+116,2025-10-04,Espresso,Bangalore,Regular,2,250.00,500.00
+117,2025-01-21,Espresso,Mumbai,Regular,1,220.00,220.00
+118,2025-03-20,Cappuccino,Mumbai,New,2,220.00,440.00
+119,2025-04-22,Mocha,Bangalore,New,3,220.00,660.00
+120,2025-11-07,"Cold Brew",Delhi,Regular,5,120.00,600.00
+121,2025-10-24,Espresso,Bangalore,Premium,7,200.00,1400.00
+122,2025-04-12,Espresso,Gurugram,Premium,4,120.00,480.00
+123,2025-12-23,Latte,Gurugram,Regular,1,180.00,180.00
+124,2025-09-30,Mocha,Bangalore,Regular,6,120.00,720.00
+125,2025-08-04,Mocha,Delhi,New,6,250.00,1500.00
+126,2025-08-24,"Cold Brew",Mumbai,New,3,250.00,750.00
+127,2025-09-25,"Cold Brew",Bangalore,Premium,8,200.00,1600.00
+128,2025-08-12,"Cold Brew",Gurugram,New,6,150.00,900.00
+129,2025-02-14,Latte,Jaipur,Regular,8,220.00,1760.00
+130,2025-11-09,"Cold Brew",Jaipur,New,1,200.00,200.00
+131,2025-06-16,Cappuccino,Jaipur,Regular,6,180.00,1080.00
+132,2025-06-24,Latte,Gurugram,Premium,5,220.00,1100.00
+133,2025-01-06,Americano,Mumbai,Regular,4,250.00,1000.00
+134,2025-07-28,Mocha,Gurugram,Regular,8,250.00,2000.00
+135,2025-12-31,Mocha,Jaipur,Regular,2,180.00,360.00
+136,2025-04-24,Mocha,Mumbai,New,6,200.00,1200.00
+137,2025-10-11,Americano,Bangalore,New,6,180.00,1080.00
+138,2025-12-26,Mocha,Bangalore,New,5,150.00,750.00
+139,2025-03-03,"Cold Brew",Mumbai,New,2,250.00,500.00
+140,2025-10-02,"Cold Brew",Mumbai,Regular,4,250.00,1000.00
+141,2025-09-05,Latte,Gurugram,Premium,5,120.00,600.00
+142,2025-04-10,Latte,Mumbai,New,3,180.00,540.00
+143,2025-01-08,"Cold Brew",Gurugram,Regular,5,120.00,600.00
+144,2025-01-28,Americano,Bangalore,Premium,3,250.00,750.00
+145,2025-09-09,Espresso,Delhi,Premium,5,200.00,1000.00
+146,2025-09-03,Mocha,Bangalore,Regular,1,180.00,180.00
+147,2025-09-02,Espresso,Delhi,New,8,120.00,960.00
+148,2025-10-23,"Cold Brew",Delhi,Regular,3,220.00,660.00
+149,2025-06-05,Espresso,Mumbai,Regular,7,220.00,1540.00
+150,2025-11-02,Americano,Mumbai,Premium,7,200.00,1400.00
+151,2025-08-15,Latte,Gurugram,New,5,220.00,1100.00
+152,2025-11-14,Espresso,Gurugram,Premium,2,150.00,300.00
+153,2025-11-17,Cappuccino,Bangalore,Premium,2,150.00,300.00
+154,2025-05-03,Cappuccino,Gurugram,Regular,3,120.00,360.00
+155,2025-07-29,Mocha,Gurugram,New,5,120.00,600.00
+156,2025-04-29,Latte,Bangalore,Premium,8,120.00,960.00
+157,2025-12-18,Cappuccino,Bangalore,Premium,4,200.00,800.00
+158,2025-02-28,Americano,Mumbai,Premium,3,180.00,540.00
+159,2025-03-14,Espresso,Delhi,Regular,5,220.00,1100.00
+160,2025-10-19,Latte,Jaipur,Regular,8,250.00,2000.00
+161,2025-06-05,"Cold Brew",Jaipur,New,8,200.00,1600.00
+162,2025-02-11,Americano,Delhi,New,6,220.00,1320.00
+163,2025-05-09,Espresso,Delhi,Regular,1,250.00,250.00
+164,2025-05-18,Americano,Delhi,Regular,8,220.00,1760.00
+165,2025-11-30,Mocha,Bangalore,Regular,7,250.00,1750.00
+166,2025-09-09,Espresso,Jaipur,New,7,180.00,1260.00
+167,2025-06-14,"Cold Brew",Delhi,Regular,6,200.00,1200.00
+168,2025-12-22,Mocha,Bangalore,Premium,7,220.00,1540.00
+169,2025-01-19,Mocha,Delhi,New,5,180.00,900.00
+170,2025-03-01,Mocha,Gurugram,Regular,8,200.00,1600.00
+171,2025-01-28,Cappuccino,Gurugram,New,8,250.00,2000.00
+172,2025-08-15,Espresso,Mumbai,New,3,180.00,540.00
+173,2025-08-13,"Cold Brew",Jaipur,Regular,1,250.00,250.00
+174,2025-11-08,Cappuccino,Mumbai,New,1,220.00,220.00
+175,2025-07-28,Espresso,Mumbai,Regular,8,120.00,960.00
+176,2025-11-28,Cappuccino,Jaipur,Premium,5,220.00,1100.00
+177,2025-12-28,Latte,Jaipur,New,8,150.00,1200.00
+178,2025-08-22,Americano,Mumbai,New,4,220.00,880.00
+179,2025-09-18,"Cold Brew",Mumbai,Regular,5,200.00,1000.00
+180,2025-06-24,Americano,Bangalore,Regular,5,250.00,1250.00
+181,2025-06-02,Americano,Gurugram,Premium,8,150.00,1200.00
+182,2025-08-17,Americano,Jaipur,New,6,220.00,1320.00
+183,2025-10-06,Mocha,Jaipur,New,4,250.00,1000.00
+184,2025-05-03,Americano,Jaipur,Regular,7,120.00,840.00
+185,2025-06-12,"Cold Brew",Jaipur,Premium,7,200.00,1400.00
+186,2025-12-06,"Cold Brew",Mumbai,New,1,150.00,150.00
+187,2025-09-15,Americano,Bangalore,Regular,8,120.00,960.00
+188,2025-09-27,Mocha,Delhi,Premium,3,200.00,600.00
+189,2025-12-02,Cappuccino,Delhi,New,5,180.00,900.00
+190,2025-11-16,"Cold Brew",Jaipur,Premium,2,180.00,360.00
+191,2025-12-12,Americano,Jaipur,New,8,220.00,1760.00
+192,2025-01-19,Americano,Delhi,Regular,5,150.00,750.00
+193,2025-02-16,Mocha,Delhi,Premium,2,200.00,400.00
+194,2025-03-27,"Cold Brew",Bangalore,Regular,1,180.00,180.00
+195,2025-01-29,Latte,Bangalore,New,7,150.00,1050.00
+196,2025-05-06,Americano,Jaipur,Premium,3,150.00,450.00
+197,2025-03-31,Espresso,Gurugram,New,4,200.00,800.00
+198,2025-10-26,Cappuccino,Mumbai,New,5,200.00,1000.00
+199,2025-05-11,"Cold Brew",Delhi,New,5,250.00,1250.00
+200,2025-10-07,Cappuccino,Delhi,New,6,220.00,1320.00
+201,2025-06-03,"Cold Brew",Jaipur,Premium,5,200.00,1000.00
+202,2025-06-04,Cappuccino,Jaipur,New,2,150.00,300.00
+203,2025-07-15,Americano,Bangalore,Premium,5,250.00,1250.00
+204,2025-06-01,Espresso,Jaipur,New,1,220.00,220.00
+205,2025-12-18,"Cold Brew",Delhi,Premium,8,180.00,1440.00
+206,2025-04-28,Americano,Bangalore,Regular,4,220.00,880.00
+207,2025-05-09,"Cold Brew",Mumbai,Premium,2,250.00,500.00
+208,2025-11-27,Espresso,Bangalore,New,1,220.00,220.00
+209,2025-07-06,"Cold Brew",Mumbai,Regular,5,180.00,900.00
+210,2025-08-01,Cappuccino,Mumbai,Regular,6,220.00,1320.00
+211,2025-09-14,Latte,Mumbai,New,8,180.00,1440.00
+212,2025-06-23,Espresso,Jaipur,Regular,3,150.00,450.00
+213,2025-12-13,"Cold Brew",Jaipur,Premium,6,120.00,720.00
+214,2025-07-22,Espresso,Bangalore,Premium,2,200.00,400.00
+215,2025-07-08,"Cold Brew",Bangalore,Premium,7,250.00,1750.00
+216,2025-07-10,Espresso,Mumbai,New,1,220.00,220.00
+217,2025-10-15,Latte,Gurugram,Regular,2,250.00,500.00
+218,2025-08-26,"Cold Brew",Bangalore,Premium,7,120.00,840.00
+219,2025-03-13,Espresso,Delhi,New,8,120.00,960.00
+220,2025-02-19,Cappuccino,Gurugram,Regular,7,200.00,1400.00
+221,2025-07-09,"Cold Brew",Gurugram,New,3,200.00,600.00
+222,2025-12-02,Espresso,Jaipur,Premium,7,180.00,1260.00
+223,2025-01-17,"Cold Brew",Bangalore,Regular,8,200.00,1600.00
+224,2025-05-01,Latte,Delhi,Premium,6,220.00,1320.00
+225,2025-11-27,Latte,Delhi,New,5,150.00,750.00
+226,2025-03-04,Mocha,Delhi,Premium,4,250.00,1000.00
+227,2025-11-24,Americano,Delhi,Regular,6,150.00,900.00
+228,2025-03-06,Americano,Mumbai,Regular,4,220.00,880.00
+229,2025-04-21,Cappuccino,Bangalore,Regular,1,180.00,180.00
+230,2025-03-16,Cappuccino,Gurugram,New,3,120.00,360.00
+231,2025-12-05,Espresso,Mumbai,Regular,6,150.00,900.00
+232,2025-10-29,Latte,Delhi,Regular,5,120.00,600.00
+233,2025-03-06,"Cold Brew",Jaipur,Premium,2,250.00,500.00
+234,2025-02-02,Mocha,Jaipur,New,2,200.00,400.00
+235,2025-09-15,Cappuccino,Gurugram,Regular,5,200.00,1000.00
+236,2025-11-26,Espresso,Delhi,New,7,200.00,1400.00
+237,2025-12-18,Espresso,Jaipur,Premium,8,120.00,960.00
+238,2025-02-11,Latte,Gurugram,Regular,2,150.00,300.00
+239,2025-05-21,Americano,Gurugram,Premium,6,200.00,1200.00
+240,2025-11-02,Americano,Bangalore,New,7,120.00,840.00
+241,2025-12-26,Espresso,Gurugram,Premium,4,200.00,800.00
+242,2025-08-20,Cappuccino,Jaipur,New,8,200.00,1600.00
+243,2025-08-01,"Cold Brew",Delhi,New,7,180.00,1260.00
+244,2025-12-07,Latte,Bangalore,Regular,8,120.00,960.00
+245,2025-02-16,Espresso,Delhi,New,2,250.00,500.00
+246,2025-07-10,Cappuccino,Gurugram,Regular,6,250.00,1500.00
+247,2025-03-04,Mocha,Bangalore,Premium,7,250.00,1750.00
+248,2025-01-27,Latte,Gurugram,New,6,120.00,720.00
+249,2025-10-23,Americano,Mumbai,Regular,8,150.00,1200.00
+250,2025-02-25,Latte,Gurugram,New,2,180.00,360.00
+251,2025-10-21,Cappuccino,Jaipur,Premium,1,220.00,220.00
+252,2025-12-03,"Cold Brew",Bangalore,Regular,3,180.00,540.00
+253,2025-12-26,Latte,Bangalore,New,1,150.00,150.00
+254,2025-03-15,Americano,Jaipur,Regular,3,250.00,750.00
+255,2025-11-21,Espresso,Delhi,Premium,4,200.00,800.00
+256,2025-08-03,Mocha,Bangalore,Regular,6,180.00,1080.00
+257,2025-06-16,Americano,Gurugram,Regular,1,150.00,150.00
+258,2025-03-22,Americano,Delhi,Premium,2,180.00,360.00
+259,2025-08-15,"Cold Brew",Jaipur,New,8,200.00,1600.00
+260,2025-05-20,Cappuccino,Gurugram,Regular,6,200.00,1200.00
+261,2025-02-26,Latte,Gurugram,New,5,120.00,600.00
+262,2025-04-23,Mocha,Gurugram,Regular,1,150.00,150.00
+263,2025-06-04,Cappuccino,Mumbai,New,5,180.00,900.00
+264,2025-03-03,Espresso,Jaipur,Premium,7,150.00,1050.00
+265,2025-03-08,Mocha,Gurugram,Premium,4,220.00,880.00
+266,2025-10-14,"Cold Brew",Bangalore,Regular,7,250.00,1750.00
+267,2025-01-22,Mocha,Delhi,New,2,180.00,360.00
+268,2025-10-22,Mocha,Gurugram,New,7,180.00,1260.00
+269,2025-02-28,Mocha,Delhi,New,3,220.00,660.00
+270,2025-08-24,"Cold Brew",Bangalore,Regular,7,120.00,840.00
+271,2025-05-05,Mocha,Gurugram,New,2,200.00,400.00
+272,2025-06-08,"Cold Brew",Bangalore,Regular,6,150.00,900.00
+273,2025-02-09,Americano,Delhi,Premium,4,180.00,720.00
+274,2025-06-29,"Cold Brew",Mumbai,Regular,2,150.00,300.00
+275,2025-05-12,Cappuccino,Mumbai,Premium,3,250.00,750.00
+276,2025-02-08,Cappuccino,Jaipur,New,8,250.00,2000.00
+277,2025-10-17,"Cold Brew",Gurugram,New,6,150.00,900.00
+278,2025-08-14,Espresso,Jaipur,New,5,180.00,900.00
+279,2025-10-30,Espresso,Bangalore,Premium,2,180.00,360.00
+280,2025-08-25,Mocha,Delhi,Regular,6,180.00,1080.00
+281,2025-02-09,"Cold Brew",Delhi,Premium,7,200.00,1400.00
+282,2025-10-25,Americano,Delhi,New,4,180.00,720.00
+283,2025-11-06,Mocha,Gurugram,Regular,1,200.00,200.00
+284,2025-02-22,Latte,Delhi,Premium,3,120.00,360.00
+285,2025-05-07,"Cold Brew",Jaipur,New,3,180.00,540.00
+286,2025-07-10,Latte,Jaipur,New,6,250.00,1500.00
+287,2025-11-03,Espresso,Bangalore,Regular,6,120.00,720.00
+288,2025-10-13,"Cold Brew",Jaipur,New,5,250.00,1250.00
+289,2025-12-03,Americano,Mumbai,New,2,220.00,440.00
+290,2025-12-06,Cappuccino,Bangalore,New,7,150.00,1050.00
+291,2025-11-01,"Cold Brew",Delhi,New,7,250.00,1750.00
+292,2025-06-18,Cappuccino,Gurugram,Regular,7,220.00,1540.00
+293,2025-07-05,Espresso,Bangalore,New,3,150.00,450.00
+294,2025-06-24,Mocha,Mumbai,Regular,3,150.00,450.00
+295,2025-02-09,Latte,Delhi,Premium,1,250.00,250.00
+296,2025-06-22,Americano,Mumbai,Premium,7,150.00,1050.00
+297,2025-03-25,Cappuccino,Gurugram,Regular,8,120.00,960.00
+298,2025-07-30,Latte,Mumbai,New,5,250.00,1250.00
+299,2025-08-18,Cappuccino,Gurugram,Regular,5,200.00,1000.00
+300,2025-04-10,Latte,Gurugram,New,8,180.00,1440.00
+301,2025-07-15,Americano,Gurugram,New,3,150.00,450.00
+302,2025-11-06,Cappuccino,Bangalore,Regular,8,180.00,1440.00
+303,2025-10-11,Espresso,Gurugram,Regular,5,120.00,600.00
+304,2025-03-24,Latte,Jaipur,Premium,3,200.00,600.00
+305,2025-02-16,Cappuccino,Jaipur,New,1,200.00,200.00
+306,2025-01-28,Mocha,Gurugram,New,4,200.00,800.00
+307,2025-02-11,Latte,Mumbai,Regular,6,120.00,720.00
+308,2025-11-29,Latte,Mumbai,Regular,1,180.00,180.00
+309,2025-08-30,"Cold Brew",Mumbai,Premium,8,200.00,1600.00
+310,2025-11-12,Espresso,Delhi,Regular,5,150.00,750.00
+311,2025-03-18,Americano,Gurugram,Premium,7,120.00,840.00
+312,2025-05-28,Cappuccino,Bangalore,Regular,1,150.00,150.00
+313,2025-08-03,"Cold Brew",Gurugram,New,2,120.00,240.00
+314,2025-09-13,Americano,Gurugram,Regular,4,250.00,1000.00
+315,2025-03-15,Latte,Jaipur,Regular,6,150.00,900.00
+316,2025-10-20,Mocha,Mumbai,Premium,2,220.00,440.00
+317,2025-07-04,Espresso,Gurugram,Premium,1,200.00,200.00
+318,2025-08-29,Espresso,Jaipur,New,5,250.00,1250.00
+319,2025-01-09,Latte,Delhi,New,4,250.00,1000.00
+320,2025-12-03,"Cold Brew",Delhi,Premium,6,150.00,900.00
+321,2025-01-23,Latte,Gurugram,New,3,250.00,750.00
+322,2025-08-26,"Cold Brew",Jaipur,Premium,3,150.00,450.00
+323,2025-02-02,"Cold Brew",Jaipur,Regular,5,150.00,750.00
+324,2025-01-23,Cappuccino,Delhi,New,5,220.00,1100.00
+325,2025-07-23,Americano,Jaipur,New,1,250.00,250.00
+326,2025-04-08,Latte,Bangalore,Regular,6,180.00,1080.00
+327,2025-03-05,Latte,Jaipur,New,8,200.00,1600.00
+328,2025-06-23,Cappuccino,Jaipur,Premium,8,180.00,1440.00
+329,2025-09-23,Latte,Delhi,Premium,7,120.00,840.00
+330,2025-08-09,Americano,Mumbai,Premium,5,180.00,900.00
+331,2025-02-22,Espresso,Bangalore,Premium,5,180.00,900.00
+332,2025-08-17,Americano,Jaipur,Regular,8,180.00,1440.00
+333,2025-08-17,Espresso,Bangalore,Premium,7,180.00,1260.00
+334,2025-11-24,Espresso,Delhi,Premium,7,180.00,1260.00
+335,2025-09-20,"Cold Brew",Mumbai,Regular,3,220.00,660.00
+336,2025-12-14,Mocha,Delhi,Regular,2,150.00,300.00
+337,2025-11-27,Latte,Bangalore,New,1,220.00,220.00
+338,2025-03-20,"Cold Brew",Jaipur,New,6,200.00,1200.00
+339,2025-02-09,Americano,Mumbai,Premium,6,200.00,1200.00
+340,2025-06-10,"Cold Brew",Bangalore,Regular,2,120.00,240.00
+341,2025-04-06,Mocha,Gurugram,New,2,180.00,360.00
+342,2025-05-14,"Cold Brew",Jaipur,Regular,5,250.00,1250.00
+343,2025-09-09,Cappuccino,Delhi,Regular,2,200.00,400.00
+344,2025-03-30,"Cold Brew",Jaipur,Regular,6,250.00,1500.00
+345,2025-06-27,"Cold Brew",Delhi,Premium,5,180.00,900.00
+346,2025-03-22,"Cold Brew",Mumbai,New,4,120.00,480.00
+347,2025-04-13,Cappuccino,Mumbai,New,1,180.00,180.00
+348,2025-10-11,Americano,Bangalore,New,3,220.00,660.00
+349,2025-02-14,Espresso,Bangalore,New,8,220.00,1760.00
+350,2025-07-30,Mocha,Gurugram,Regular,3,180.00,540.00
+351,2025-11-25,Espresso,Jaipur,New,6,150.00,900.00
+352,2025-10-10,"Cold Brew",Gurugram,Regular,3,200.00,600.00
+353,2025-09-15,Espresso,Delhi,Premium,3,180.00,540.00
+354,2025-03-26,Cappuccino,Bangalore,Premium,4,180.00,720.00
+355,2025-09-23,Latte,Delhi,New,4,250.00,1000.00
+356,2025-10-10,Latte,Mumbai,Premium,5,220.00,1100.00
+357,2025-10-01,Espresso,Gurugram,Premium,3,220.00,660.00
+358,2025-10-25,Cappuccino,Mumbai,Premium,6,220.00,1320.00
+359,2025-01-22,Espresso,Delhi,Regular,5,250.00,1250.00
+360,2025-04-18,Americano,Jaipur,Premium,1,200.00,200.00
+361,2025-11-18,Americano,Bangalore,Premium,5,200.00,1000.00
+362,2025-05-06,"Cold Brew",Jaipur,New,8,120.00,960.00
+363,2025-12-19,Espresso,Mumbai,New,7,200.00,1400.00
+364,2025-08-26,Cappuccino,Bangalore,Premium,3,180.00,540.00
+365,2025-06-13,"Cold Brew",Bangalore,New,3,180.00,540.00
+366,2025-09-21,Americano,Delhi,New,4,200.00,800.00
+367,2025-03-04,Latte,Jaipur,Regular,3,120.00,360.00
+368,2025-01-26,Latte,Jaipur,Premium,7,150.00,1050.00
+369,2025-03-23,Latte,Gurugram,Premium,6,150.00,900.00
+370,2025-03-23,Mocha,Gurugram,New,8,180.00,1440.00
+371,2025-09-12,Espresso,Delhi,New,8,150.00,1200.00
+372,2025-04-21,Americano,Bangalore,Regular,1,180.00,180.00
+373,2025-09-11,Americano,Jaipur,New,1,120.00,120.00
+374,2025-08-09,Cappuccino,Bangalore,Premium,6,200.00,1200.00
+375,2025-07-07,Espresso,Jaipur,Regular,4,180.00,720.00
+376,2025-10-11,Latte,Delhi,New,8,220.00,1760.00
+377,2025-05-24,Americano,Gurugram,Regular,3,120.00,360.00
+378,2025-07-21,Latte,Bangalore,Premium,6,150.00,900.00
+379,2025-04-12,Americano,Gurugram,New,1,120.00,120.00
+380,2025-01-20,Cappuccino,Bangalore,New,8,150.00,1200.00
+381,2025-11-07,Americano,Mumbai,New,6,150.00,900.00
+382,2025-07-21,Americano,Bangalore,Premium,6,220.00,1320.00
+383,2025-09-18,Americano,Jaipur,Premium,5,200.00,1000.00
+384,2025-01-09,Latte,Bangalore,Premium,2,200.00,400.00
+385,2025-10-26,Latte,Delhi,Premium,8,180.00,1440.00
+386,2025-12-02,Americano,Gurugram,Regular,1,220.00,220.00
+387,2025-09-03,Cappuccino,Gurugram,Premium,7,150.00,1050.00
+388,2025-12-15,Cappuccino,Delhi,Premium,2,150.00,300.00
+389,2025-01-10,Mocha,Bangalore,New,3,200.00,600.00
+390,2025-12-20,Cappuccino,Jaipur,Premium,8,250.00,2000.00
+391,2025-02-01,"Cold Brew",Mumbai,Premium,4,220.00,880.00
+392,2025-06-16,"Cold Brew",Jaipur,Premium,7,180.00,1260.00
+393,2025-03-30,Mocha,Gurugram,New,6,250.00,1500.00
+394,2025-12-15,"Cold Brew",Bangalore,Premium,8,150.00,1200.00
+395,2025-05-07,Latte,Gurugram,New,4,180.00,720.00
+396,2025-05-28,"Cold Brew",Mumbai,Premium,8,180.00,1440.00
+397,2025-09-03,Latte,Gurugram,Premium,5,180.00,900.00
+398,2025-03-04,Americano,Gurugram,New,7,180.00,1260.00
+399,2025-03-16,Latte,Delhi,New,2,180.00,360.00
+400,2025-08-15,"Cold Brew",Bangalore,Premium,8,150.00,1200.00
+401,2025-04-14,Americano,Bangalore,Premium,5,150.00,750.00
+402,2025-02-25,Americano,Gurugram,Regular,4,120.00,480.00
+403,2025-12-09,Americano,Mumbai,Premium,4,120.00,480.00
+404,2025-02-21,Mocha,Bangalore,Premium,8,120.00,960.00
+405,2025-12-15,Cappuccino,Delhi,Premium,3,200.00,600.00
+406,2025-12-01,Mocha,Jaipur,Premium,4,180.00,720.00
+407,2025-06-14,Latte,Delhi,Regular,4,220.00,880.00
+408,2025-01-20,Cappuccino,Jaipur,Regular,1,200.00,200.00
+409,2025-09-11,Cappuccino,Bangalore,Regular,1,180.00,180.00
+410,2025-10-18,Americano,Delhi,New,5,200.00,1000.00
+411,2025-11-25,Americano,Gurugram,New,3,220.00,660.00
+412,2025-08-28,Latte,Mumbai,Regular,6,150.00,900.00
+413,2025-08-23,"Cold Brew",Bangalore,Premium,3,120.00,360.00
+414,2025-06-22,Latte,Gurugram,Premium,4,150.00,600.00
+415,2025-11-09,"Cold Brew",Jaipur,New,6,120.00,720.00
+416,2025-07-25,"Cold Brew",Delhi,Regular,3,200.00,600.00
+417,2025-06-15,Cappuccino,Delhi,New,7,150.00,1050.00
+418,2025-08-17,Latte,Bangalore,New,1,180.00,180.00
+419,2025-12-01,Latte,Mumbai,Regular,2,200.00,400.00
+420,2025-06-07,Cappuccino,Jaipur,Premium,5,250.00,1250.00
+421,2025-03-02,"Cold Brew",Bangalore,New,4,150.00,600.00
+422,2025-03-10,Mocha,Mumbai,New,6,200.00,1200.00
+423,2025-12-26,Americano,Jaipur,Premium,4,150.00,600.00
+424,2025-12-15,Americano,Delhi,Premium,8,220.00,1760.00
+425,2025-12-27,Latte,Delhi,Premium,2,120.00,240.00
+426,2025-10-08,Americano,Mumbai,Premium,3,150.00,450.00
+427,2025-06-17,Americano,Jaipur,Regular,4,250.00,1000.00
+428,2025-10-26,Mocha,Delhi,Premium,8,120.00,960.00
+429,2025-08-21,Cappuccino,Gurugram,New,8,220.00,1760.00
+430,2025-01-30,Americano,Jaipur,Premium,5,250.00,1250.00
+431,2025-01-12,Mocha,Bangalore,Regular,4,220.00,880.00
+432,2025-02-07,Espresso,Jaipur,New,2,220.00,440.00
+433,2025-01-31,Espresso,Jaipur,Regular,5,200.00,1000.00
+434,2025-04-03,Cappuccino,Jaipur,New,7,200.00,1400.00
+435,2025-07-13,Mocha,Delhi,Premium,3,250.00,750.00
+436,2025-06-28,Espresso,Mumbai,Premium,7,220.00,1540.00
+437,2025-03-07,"Cold Brew",Mumbai,Regular,1,180.00,180.00
+438,2025-08-26,"Cold Brew",Gurugram,New,7,150.00,1050.00
+439,2025-05-07,Mocha,Bangalore,Regular,5,150.00,750.00
+440,2025-02-27,Espresso,Jaipur,Premium,1,150.00,150.00
+441,2025-04-16,Espresso,Delhi,Premium,1,200.00,200.00
+442,2025-11-03,"Cold Brew",Delhi,Regular,1,200.00,200.00
+443,2025-08-13,Cappuccino,Gurugram,Regular,1,150.00,150.00
+444,2025-09-15,Latte,Mumbai,Premium,6,220.00,1320.00
+445,2025-11-03,"Cold Brew",Bangalore,Regular,5,150.00,750.00
+446,2025-12-05,Americano,Mumbai,New,5,180.00,900.00
+447,2025-02-01,Americano,Gurugram,Premium,3,250.00,750.00
+448,2025-12-14,Mocha,Gurugram,New,1,180.00,180.00
+449,2025-11-26,"Cold Brew",Jaipur,Premium,6,250.00,1500.00
+450,2025-08-02,Mocha,Mumbai,New,7,150.00,1050.00
+451,2025-10-03,Mocha,Mumbai,Regular,5,250.00,1250.00
+452,2025-03-15,Mocha,Delhi,Premium,7,200.00,1400.00
+453,2025-10-13,Americano,Mumbai,New,4,180.00,720.00
+454,2025-04-15,Latte,Delhi,New,6,120.00,720.00
+455,2025-10-02,"Cold Brew",Mumbai,Regular,5,200.00,1000.00
+456,2025-12-11,Americano,Gurugram,Regular,2,150.00,300.00
+457,2025-10-28,"Cold Brew",Gurugram,Regular,8,150.00,1200.00
+458,2025-06-20,Latte,Delhi,Regular,4,250.00,1000.00
+459,2025-03-02,"Cold Brew",Jaipur,Regular,4,200.00,800.00
+460,2025-05-03,Americano,Bangalore,New,7,200.00,1400.00
+461,2025-10-01,"Cold Brew",Bangalore,New,5,180.00,900.00
+462,2025-09-20,Mocha,Jaipur,Regular,8,180.00,1440.00
+463,2025-04-15,Latte,Bangalore,New,1,220.00,220.00
+464,2025-04-24,"Cold Brew",Mumbai,Regular,5,220.00,1100.00
+465,2025-10-27,Americano,Jaipur,New,3,150.00,450.00
+466,2025-06-18,Cappuccino,Jaipur,Premium,4,200.00,800.00
+467,2025-10-09,"Cold Brew",Bangalore,New,8,250.00,2000.00
+468,2025-11-25,"Cold Brew",Jaipur,New,3,250.00,750.00
+469,2025-06-30,Cappuccino,Mumbai,Premium,8,150.00,1200.00
+470,2025-10-05,"Cold Brew",Delhi,Premium,1,120.00,120.00
+471,2025-12-09,Espresso,Delhi,New,3,250.00,750.00
+472,2025-04-29,Espresso,Mumbai,Regular,4,220.00,880.00
+473,2025-08-22,Latte,Delhi,Premium,8,250.00,2000.00
+474,2025-09-07,Espresso,Delhi,Premium,7,120.00,840.00
+475,2025-01-09,Americano,Bangalore,Premium,5,120.00,600.00
+476,2025-09-15,"Cold Brew",Jaipur,Regular,2,120.00,240.00
+477,2025-09-26,Cappuccino,Mumbai,Regular,5,180.00,900.00
+478,2025-05-17,Mocha,Delhi,New,7,200.00,1400.00
+479,2025-10-17,Cappuccino,Mumbai,New,2,250.00,500.00
+480,2025-11-29,Espresso,Delhi,New,7,200.00,1400.00
+481,2025-10-10,Mocha,Delhi,Premium,1,250.00,250.00
+482,2025-03-29,Espresso,Jaipur,New,6,220.00,1320.00
+483,2025-02-18,Americano,Delhi,Regular,4,250.00,1000.00
+484,2025-10-18,Mocha,Bangalore,Regular,2,250.00,500.00
+485,2025-05-24,Americano,Gurugram,Premium,1,150.00,150.00
+486,2025-06-11,Espresso,Mumbai,Premium,3,250.00,750.00
+487,2025-07-23,Espresso,Bangalore,Regular,4,220.00,880.00
+488,2025-07-19,"Cold Brew",Gurugram,New,7,250.00,1750.00
+489,2025-03-13,"Cold Brew",Delhi,Premium,6,120.00,720.00
+490,2025-02-20,Mocha,Mumbai,Regular,6,220.00,1320.00
+491,2025-11-11,Americano,Jaipur,New,1,250.00,250.00
+492,2025-05-20,Mocha,Jaipur,Regular,6,220.00,1320.00
+493,2025-07-12,Mocha,Mumbai,Premium,7,120.00,840.00
+494,2025-11-13,Latte,Mumbai,Premium,2,120.00,240.00
+495,2025-05-18,Cappuccino,Jaipur,Premium,3,250.00,750.00
+496,2025-07-19,Latte,Bangalore,Regular,2,120.00,240.00
+497,2025-06-07,Mocha,Bangalore,New,2,150.00,300.00
+498,2025-02-14,Cappuccino,Jaipur,New,7,120.00,840.00
+499,2025-01-14,Espresso,Bangalore,Premium,2,220.00,440.00
+500,2025-11-03,Latte,Jaipur,Regular,5,200.00,1000.00
